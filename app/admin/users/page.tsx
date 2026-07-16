@@ -66,7 +66,7 @@ export default function AdminUsersPage() {
     <div>
       <h1 className="font-display text-3xl mb-8">Users</h1>
 
-      <div className="bg-white border border-line rounded-xl2 overflow-hidden">
+      <div className="bg-white border border-line rounded-xl2 overflow-auto">
         {loading ? (
           <p className="p-8 text-center text-ink/50">Loading users…</p>
         ) : users.length === 0 ? (
